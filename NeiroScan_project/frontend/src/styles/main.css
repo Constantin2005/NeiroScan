@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+}
+
+#app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #666;
+}
+
+.input-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .input-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+.resume-input, .vacancy-input {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  resize: vertical;
+}
+
+input[type="file"] {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button.primary {
+  background: #42b883;
+  color: white;
+}
+
+button.primary:hover:not(:disabled) {
+  background: #33a06f;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #fee;
+  color: #c33;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 20px 0;
+}
+
+.results {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.results h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.fields-container {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.field-row {
+  display: flex;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.field-key {
+  width: 200px;
+  font-weight: 600;
+  color: #555;
+  flex-shrink: 0;
+}
+
+.field-value {
+  color: #333;
+  word-break: break-word;
+}
+
+.meta-info {
+  margin-top: 15px;
+  color: #888;
+  text-align: right;
+}
+
+.match {
+  border-left: 4px solid #42b883;
+}
+
+.score-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.score-circle {
+  display: inline-block;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #42b883, #33a06f);
+  border-radius: 50px;
+  color: white;
+}
+
+.score-value {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.score-max {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.match-details {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.breakdown, .missing-skills, .strengths {
+  margin-top: 20px;
+}
+
+.breakdown h3, .missing-skills h3, .strengths h3 {
+  font-size: 1em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.skill-tag.missing {
+  background: #fee;
+  color: #c33;
+}
+
+.skill-tag.strength {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
